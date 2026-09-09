@@ -10,7 +10,7 @@
 >   `typescript-generator` Maven plugin, Java being the source of truth).
 >
 > The full demo built on this PoC is
-> [`../2026-03-09_hda-springboot-graalvm-jsx-demo`](../2026-03-09_hda-springboot-graalvm-jsx-demo),
+> [`../2026-03-09_hda-springboot-graalvm-hono-demo`](../2026-03-09_hda-springboot-graalvm-hono-demo),
 > which follows both current conventions.
 
 ## Development
